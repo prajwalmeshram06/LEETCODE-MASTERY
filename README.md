@@ -10,6 +10,7 @@ Everyday Solved leetcode questions will be here
 | [0050-powx-n](https://github.com/prajwalmeshram06/LEETCODE-MASTERY/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/prajwalmeshram06/LEETCODE-MASTERY/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/prajwalmeshram06/LEETCODE-MASTERY/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/prajwalmeshram06/LEETCODE-MASTERY/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/prajwalmeshram06/LEETCODE-MASTERY/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/prajwalmeshram06/LEETCODE-MASTERY/tree/master/0357-count-numbers-with-unique-digits) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/prajwalmeshram06/LEETCODE-MASTERY/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -749,4 +750,8 @@ Everyday Solved leetcode questions will be here
 |  |
 | ------- |
 | [0518-coin-change-ii](https://github.com/prajwalmeshram06/LEETCODE-MASTERY/tree/master/0518-coin-change-ii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/prajwalmeshram06/LEETCODE-MASTERY/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
